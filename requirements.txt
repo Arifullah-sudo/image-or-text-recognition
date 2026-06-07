@@ -1,0 +1,5 @@
+# MobileNet-SSD Object Detection Project
+# Install with:  pip install -r requirements.txt
+
+opencv-python>=4.8.0        # Core computer vision — DNN, VideoCapture, imshow
+numpy>=1.24.0               # Array operations (blob building, coordinate math)
